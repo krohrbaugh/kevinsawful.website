@@ -1,8 +1,8 @@
 # Site settings
 title:            "Kevin's Awful Website"
 # tagline:          "by Kevin Rohrbaugh"
-description:      "Made by a programmer and gamer in San Francisco."
-url:              "http://kevinsawful.website"
+description:      "Made by a programmer and gamer in Ohio."
+url:              "https://kevinrohrbaugh.com"
 baseurl:          ""
 paginate:         5
 jquery-version:   "2.1.3"
@@ -15,7 +15,7 @@ author:
   twitter:        "https://twitter.com/krohrbaugh"
   github:         "https://github.com/krohrbaugh"
   linkedin:       "https://www.linkedin.com/in/krohrbaugh"
-  steam:          "http://steamcommunity.com/id/krohrbaugh"
+  steam:          "https://steamcommunity.com/id/super_kev/"
 
 # Build settings
 markdown:         redcarpet
